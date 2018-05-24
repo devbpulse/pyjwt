@@ -58,3 +58,5 @@ docs/_build/
 target/
 
 .pytest_cache
+config.bat
+node_modules
